@@ -1,0 +1,25 @@
+# P01 ts-basics
+
+15 TypeScript labs based on *Total TypeScript Essentials* (Matt Pocock) and
+*Programming TypeScript* (Boris Cherny), using health insurance data
+(members, policies, claims).
+
+## How to run
+
+    npm install
+    npm run lab src/lab01-setup.ts   # run one lab
+    npm run check                    # type-check every lab
+
+## Labs
+
+| Lab | Topic | What I learned |
+|---|---|---|
+| 1 | Setup and the compiler | Types are erased at compile time; runtime data still needs checking |
+
+## Hardest concepts
+
+_To be written when P01 is finished._
+
+## What I'd do differently
+
+_To be written when P01 is finished._
