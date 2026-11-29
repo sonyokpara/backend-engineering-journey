@@ -1,6 +1,9 @@
 # Backend Engineering Journey
+
 TypeScript · Node.js · PostgreSQL — 104-week plan
-Started: 23 Nov 2026 | Current week: 3 | Phase: 1
+
+Started: 23 Nov 2026 | Current week: 2 | Phase: 1
+
 | Phase | Weeks | Milestone | Status |
 |---|---|---|---|
 | 1 Foundations | 1–12 | P05 Policy Admin API | In progress |
@@ -8,7 +11,7 @@ Started: 23 Nov 2026 | Current week: 3 | Phase: 1
 | 3 Real-world | 27–52 | P15 Health Scheme Platform | Not started |
 | 4 Leadership | 53–104 | P20 Capstone | Not started |
 
-
 ## Finished projects
-- [ ] P01 ts-basics (week 3)
+
+- [ ] P01 ts-basics (due 15 Dec)
 - [ ] P02 policy-csv-cli
