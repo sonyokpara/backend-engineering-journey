@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-type Member = {
+export type Member = {
   readonly id: string;
   firstName: string;
   lastName: string;
@@ -8,13 +8,13 @@ type Member = {
   phone?: string;
 };
 
-type Plan = {
+export type Plan = {
   readonly id: string;
   name: string;
   monthlyPremium: number;
 };
 
-type Policy = {
+export type Policy = {
   readonly id: string;
   memberId: string;
   planId: string;
@@ -22,7 +22,7 @@ type Policy = {
   premium: number;
 };
 
-const members: Member[] = [
+export const members: Member[] = [
   {
     id: "MEM-001",
     firstName: "Janet",
@@ -45,7 +45,7 @@ const members: Member[] = [
   },
 ];
 
-const policies: Policy[] = [
+export const policies: Policy[] = [
   {
     id: "POL-0001",
     memberId: "MEM-001",
