@@ -15,6 +15,7 @@
 | Lab | Topic | What I learned |
 |---|---|---|
 | 1 | Setup and the compiler | Types are erased at compile time; runtime data still needs checking |
+| 2 | Object types and aliases | Excess property checks only apply to object literals |
 
 ## Hardest concepts
 
