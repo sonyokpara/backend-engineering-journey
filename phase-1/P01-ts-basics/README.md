@@ -18,6 +18,7 @@
 | 2 | Object types and aliases | Excess property checks only apply to object literals |
 | 3 | Arrays, tuples and Map | Importing a value runs its whole file; noUncheckedIndexedAccess makes list[i] possibly undefined |
 | 4 | Function parameters | Default vs optional vs rest; round money explicitly (200 * 1.15 isn't exactly 230) |
+| 5 | Function types and callbacks | A function can return a function (closure); every() combines filters with AND |
 
 ## Hardest concepts
 
