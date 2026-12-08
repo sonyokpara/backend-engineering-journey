@@ -20,6 +20,7 @@
 | 4 | Function parameters | Default vs optional vs rest; round money explicitly (200 * 1.15 isn't exactly 230) |
 | 5 | Function types and callbacks | A function can return a function (closure); every() combines filters with AND |
 | 6 | Unions, literals and narrowing | typeof narrows inside a branch; Number() is stricter than parseInt() |
+| 7 | unknown, never and discriminated unions | A never check finds missing cases; test validators with bad input |
 
 ## Hardest concepts
 
