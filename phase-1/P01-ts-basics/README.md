@@ -22,6 +22,7 @@
 | 6 | Unions, literals and narrowing | typeof narrows inside a branch; Number() is stricter than parseInt() |
 | 7 | unknown, never and discriminated unions | A never check finds missing cases; test validators with bad input |
 | 8 | Objects and utility types | Derive input types from one model; types never strip fields at runtime |
+| 9 | Mutability and as const | let widens, const keeps literals; readonly and as const have no runtime effect |
 
 ## Hardest concepts
 
