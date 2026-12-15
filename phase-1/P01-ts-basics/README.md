@@ -25,7 +25,8 @@
 | 9 | Mutability and as const | let widens, const keeps literals; readonly and as const have no runtime effect |
 | 10 | Interfaces and a generic repository | implements checks a class against a contract; #private hides data behind methods |
 | 11 | Inheritance, override and a factory | One call, many behaviours (polymorphism); a factory decides which class to create |
-
+| 12 | One source of truth | Derive types from values (typeof, keyof); types can't be checked at runtime |
+ 
 ## Hardest concepts
 
 _To be written when P01 is finished._
