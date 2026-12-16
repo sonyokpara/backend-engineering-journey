@@ -28,7 +28,8 @@
 | 12 | One source of truth | Derive types from values (typeof, keyof); types can't be checked at runtime |
 | 13 | Generic functions and types | <T> keeps the caller's type flowing through; K extends keyof T limits keys to real properties |
 | 14 | Type predicates, assertion functions and errors | Predicates teach TypeScript what a check proved; Result reports all errors, throw stops at the first |
-
+| 15 | Async data loading | Promise.all runs independent calls together (5× faster here); always await assert.rejects |
+ 
 ## Hardest concepts
 
 _To be written when P01 is finished._

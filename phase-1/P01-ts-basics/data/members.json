@@ -1,0 +1,7 @@
+[
+  { "id": "MEM-001", "firstName": "Janet", "lastName": "Konadu", "dateOfBirth": "1990-04-12" },
+  { "id": "MEM-002", "firstName": "Kofi", "lastName": "Boye", "dateOfBirth": "1980-12-12" },
+  { "id": "MEM-003", "firstName": "Felicia", "lastName": "Adwoa", "dateOfBirth": "2000-11-01" },
+  { "id": "MEM-004", "firstName": "Yaw", "lastName": "Mensah", "dateOfBirth": "1985-06-30" },
+  { "id": "MEM-005", "firstName": "", "lastName": "Owusu", "dateOfBirth": "not-a-date" }
+]
