@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+    "target": "es2023",
+    "module": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+    },
+    "include": ["src"]
+}

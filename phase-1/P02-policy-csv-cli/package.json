@@ -1,0 +1,21 @@
+{
+  "name": "p02-policy-csv-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/app/main.ts",
+    "lab": "tsx",
+    "check": "tsc",
+    "test": "node --import tsx --test \"src/app/*.test.ts\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
