@@ -2,7 +2,7 @@
 
 TypeScript · Node.js · PostgreSQL — 104-week plan
 
-Started: 23 Nov 2026 | Current week: 2 | Phase: 1
+Started: 23 Nov 2026 | Current week: 4 | Phase: 1
 
 | Phase | Weeks | Milestone | Status |
 |---|---|---|---|
@@ -13,5 +13,5 @@ Started: 23 Nov 2026 | Current week: 2 | Phase: 1
 
 ## Finished projects
 
-- [ ] P01 ts-basics (due 15 Dec)
+- [x] [P01 ts-basics](phase-1/P01-ts-basics/) (finished 16 Dec 2026)
 - [ ] P02 policy-csv-cli
