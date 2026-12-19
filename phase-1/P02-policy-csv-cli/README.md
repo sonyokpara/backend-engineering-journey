@@ -1,0 +1,40 @@
+# P02 policy-csv-cli
+
+A command-line tool that reads a CSV of fake insurance policies and prints
+active policies by plan, total premiums and policies expiring this month.
+Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
+
+## How to run
+
+    npm install
+    npm start -- data/policies.csv              # table report
+    npm start -- data/policies.csv --format json
+    npm run lab src/lab01-process.ts             # run one lab
+    npm run check                                # type-check everything
+    npm test                                     # run the CLI tests
+
+## Exit codes
+
+| Code | Meaning |
+|---|---|
+| 0 | Report printed |
+| 1 | The file couldn't be used (missing, a folder, unreadable, bad header) |
+| 2 | Wrong usage (no file, unknown option, bad --format) |
+
+## Labs
+
+| Lab | Topic | What I learned |
+|---|---|---|
+| 1 | Running scripts and process | User arguments start at argv[2]; a function should use its parameters, not reach for process.argv |
+
+## CSV rules supported
+
+_To be written in the build._
+
+## Hardest concepts
+
+_To be written when P02 is finished._
+
+## What I'd do differently
+
+_To be written when P02 is finished._
