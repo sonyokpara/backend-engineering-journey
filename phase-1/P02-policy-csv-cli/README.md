@@ -26,6 +26,7 @@ Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
 | Lab | Topic | What I learned |
 |---|---|---|
 | 1 | Running scripts and process | User arguments start at argv[2]; a function should use its parameters, not reach for process.argv |
+| 2 | Modules and paths | import.meta.dirname is fixed, cwd isn't; NodeNext imports need .js; lib files have no side effects |
 
 ## CSV rules supported
 
