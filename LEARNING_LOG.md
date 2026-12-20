@@ -2,6 +2,20 @@
 
 Newest first. 3–5 lines per session: what I did, what confused me, what's next.
 
+## 2026-12-20 (Sun) · Week 4
+- Did: started P02 policy-csv-cli. Set up the project and sample CSV, finished
+  Module 1 (Labs 1–2: process, argv, modules, paths) and Module 2 (Labs 3–4:
+  reading and writing files). Added the README skeleton and the full issue #2 checklist.
+- Learned: user arguments start at argv[2], and a function should use its
+  parameters, not reach for process.argv. import.meta.dirname is fixed but cwd
+  changes with where you run the command. Handle the fs error codes you expect
+  (ENOENT, EISDIR) and rethrow the rest. rm/mkdir with recursive+force make
+  scripts repeatable; await in for...of, never forEach.
+- Confused by: "type": "commonjs" breaking the type check, and an error code
+  typo (EN0ENT with a zero) that TypeScript couldn't catch because e.code is
+  just a string. Copy codes from the error output, don't type them.
+- Next: Labs 5–6 tomorrow (CSV lines and the quoted-field state machine).
+
 ## 2026-12-18 (Fri) · Week 4
 - Did: finished P01. Labs 8–15 (utility types, as const, classes, generics,
   predicates and errors, async), wrote the README reflections, closed issue #1.
