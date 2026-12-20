@@ -29,6 +29,7 @@ Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
 | 2 | Modules and paths | import.meta.dirname is fixed, cwd isn't; NodeNext imports need .js; lib files have no side effects |
 | 3 | Reading files and errors | Handle the error codes you expect (ENOENT, EISDIR), rethrow the rest; check e.code, never the message |
 | 4 | Writing files | mkdir/rm with recursive+force make scripts repeatable; flag "wx" refuses to overwrite; await in for...of, never forEach |
+| 5 | CSV lines and headers | Strip the BOM, split on /\r?\n/, number lines before dropping blanks; split(",") breaks on quoted commas |
 
 ## CSV rules supported
 
