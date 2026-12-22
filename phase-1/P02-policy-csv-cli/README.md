@@ -30,6 +30,7 @@ Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
 | 3 | Reading files and errors | Handle the error codes you expect (ENOENT, EISDIR), rethrow the rest; check e.code, never the message |
 | 4 | Writing files | mkdir/rm with recursive+force make scripts repeatable; flag "wx" refuses to overwrite; await in for...of, never forEach |
 | 5 | CSV lines and headers | Strip the BOM, split on /\r?\n/, number lines before dropping blanks; split(",") breaks on quoted commas |
+| 6 | CSV quoted fields | Read one character at a time with an "inside quotes" switch; "" inside quotes is one real quote; return errors, don't throw |
 
 ## CSV rules supported
 
