@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ok, err, type Result } from "./lib/result.js";
+import { parseCsv } from "./lib/csv.js";
 
 function parseCsvLine(line: string): Result<string[]> {
   const cells: string[] = []; // finished fields
@@ -68,5 +69,23 @@ const text = await readFile(sample, "utf8");
 const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/);
 const parsed = lines.filter((l) => l.trim() !== "").map(parseCsvLine);
 assert.ok(parsed.every((r) => r.ok && r.value.length === 7));
+
+// ── Test 7: the library version on your real file ──────────────
+const table = parseCsv(text);
+assert.ok(table.ok);
+assert.equal(table.value.header.length, 7);
+assert.equal(table.value.rows.length, 10); // all 10 data rows are good
+assert.equal(table.value.errors.length, 0); // no broken lines in your CSV
+assert.equal(table.value.rows[2]?.cells[1], "Mensah, Yaw");
+
+// ── Test 8: an empty file, and a broken line ───────────────────
+assert.deepEqual(parseCsv(""), { ok: false, error: "The file is empty" });
+const broken = parseCsv('a,b\n1,2\n"oops,3\n4,5,6');
+assert.ok(broken.ok);
+assert.equal(broken.value.rows.length, 1);
+assert.deepEqual(
+  broken.value.errors.map((e) => e.lineNo),
+  [3, 4],
+);
 
 console.log("Lab 6 passed");
