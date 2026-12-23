@@ -10,3 +10,12 @@ export function parseMoney(text: string): Result<number> {
   const [cedis, pesewas = ""] = t.split("."); // "120.50" -> "120" and "50"
   return ok(Number(cedis) * 100 + Number(pesewas.padEnd(2, "0")));
 }
+
+const ghs = new Intl.NumberFormat("en-GH", {
+  style: "currency",
+  currency: "GHS",
+});
+
+export function formatGhs(pesewas: number): string {
+  return ghs.format(pesewas / 100);
+}
