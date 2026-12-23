@@ -31,6 +31,7 @@ Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
 | 4 | Writing files | mkdir/rm with recursive+force make scripts repeatable; flag "wx" refuses to overwrite; await in for...of, never forEach |
 | 5 | CSV lines and headers | Strip the BOM, split on /\r?\n/, number lines before dropping blanks; split(",") breaks on quoted commas |
 | 6 | CSV quoted fields | Read one character at a time with an "inside quotes" switch; "" inside quotes is one real quote; return errors, don't throw |
+| 7 | Validating rows into policies | Money as whole pesewas, never floats; a date is real only if it survives a round trip; collect every problem, then build the typed Policy |
 
 ## CSV rules supported
 
