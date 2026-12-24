@@ -33,6 +33,7 @@ Built with Node.js and TypeScript, no libraries (Node.js Learn + API docs).
 | 6 | CSV quoted fields | Read one character at a time with an "inside quotes" switch; "" inside quotes is one real quote; return errors, don't throw |
 | 7 | Validating rows into policies | Money as whole pesewas, never floats; a date is real only if it survives a round trip; collect every problem, then build the typed Policy |
 | 8 | Totals, counts and money | Start counts at 0 for every plan; add whole pesewas, divide by 100 only to display; toSorted copies, sort changes the original |
+| 9 | Dates and expiring policies | Compare YYYY-MM-DD as text, not Date objects; getMonth() counts from 0; pass "today" in so tests never change |
 
 ## CSV rules supported
 
